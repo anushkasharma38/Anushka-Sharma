@@ -6,13 +6,12 @@ This portfolio is not a normal scrolling page — it's a **ride**. Scroll to dri
 
 ## On the ride
 - **Skills:** AI + Computer Vision, Python, React, Games, Arduino + ROS
-- **Projects:** JARVIS, Pocket Planets, VajraNet, RailNexus, NutriBot, Project Nightfall
 - **Journey:** IBM · Itomata · Universiti Putra Malaysia
 
 ## Run it
 Open `index.html` in a browser — that's it. Best with sound on and a desktop screen.
 
 ## Contact
-- Email: 202401070227@mitaoe.ac.in
+- Email: anushkasharma9731@gmail.com · +91 7276718919
 - GitHub: https://github.com/anushkasharma38
 - itch.io: https://anushkasharma38.itch.io
